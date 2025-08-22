@@ -1,0 +1,42 @@
+# CODEOWNERS file for social-sdk-657
+# Global owners - will be requested for all PRs
+* @Armor-test/dept-logging @Armor-test/grp-reporting @Armor-test/squad-ux
+
+# Directory ownership
+/utils/ @Armor-test/dept-identity @Armor-test/dept-logging @Armor-test/squad-apps
+/data/ @Armor-test/team-logging @Armor-test/squad-product @Armor-test/squad-mobile
+/lib/ @Armor-test/unit-devops @Armor-test/dept-test
+/common/ @Armor-test/team-core @Armor-test/grp-payments
+/vendor/ @Armor-test/unit-test @Armor-test/squad-tooling
+/dist/ @Armor-test/dept-billing @Armor-test/squad-ml @Armor-test/dept-logging
+/migrations/ @Armor-test/unit-design @Armor-test/dept-identity
+/hooks/ @Armor-test/team-core @Armor-test/team-governance
+/third_party/ @Armor-test/squad-cloud @Armor-test/squad-cache
+/spec/ @Armor-test/dept-logging @Armor-test/team-notifications
+/plugins/ @Armor-test/dept-release @Armor-test/grp-payments
+/modules/ @Armor-test/squad-apps @Armor-test/dept-identity
+/db/ @Armor-test/dept-api @Armor-test/squad-reporting
+/services/ @Armor-test/unit-cloud @Armor-test/dept-security @Armor-test/squad-frontend
+/static/ @Armor-test/squad-apps @Armor-test/grp-integration @Armor-test/team-reporting
+
+# File type ownership
+*.xml @Armor-test/unit-test @Armor-test/grp-reporting
+*.properties @Armor-test/team-security @Armor-test/dept-logging
+*.sql @Armor-test/squad-research @Armor-test/squad-reporting
+*.yaml @Armor-test/dept-ui @Armor-test/team-logging
+*.toml @Armor-test/squad-product @Armor-test/dept-release
+*.json @Armor-test/squad-qa @Armor-test/unit-design
+*.rb @Armor-test/dept-ui @Armor-test/squad-payments
+*.lock @Armor-test/dept-reporting @Armor-test/unit-design @Armor-test/team-frontend
+*.tsx @Armor-test/squad-ux @Armor-test/unit-test
+*.proto @Armor-test/dept-ui @Armor-test/dept-data @Armor-test/team-reporting
+*.scss @Armor-test/dept-release @Armor-test/squad-apps
+*.ts @Armor-test/dept-reliability @Armor-test/unit-design @Armor-test/dept-logging
+*.gradle @Armor-test/grp-payments @Armor-test/team-frontend @Armor-test/team-core
+*.py @Armor-test/team-governance @Armor-test/dept-release
+*.h @Armor-test/squad-ml @Armor-test/grp-reporting @Armor-test/dept-release
+
+# Security and special files
+package.json @Armor-test/dependency-team @Armor-test/security
+Jenkinsfile @Armor-test/ci-team @Armor-test/devops
+/src/**/security/ @Armor-test/security @Armor-test/compliance
